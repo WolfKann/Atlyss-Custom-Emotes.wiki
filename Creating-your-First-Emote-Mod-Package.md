@@ -1,5 +1,4 @@
-Once you have your Emote Mod Folder made and the Emote Scripts imported into unity, it's time to setup your first mod:
-
+2. Once you have your Emote Mod Folder made and the Emote Scripts imported into unity, it's time to setup your first mod:
 
 I setup three folders, named "Emote Animations, Emote Package, Sprites"
 
