@@ -1,1 +1,0 @@
-On the Releases of this Github is a Release of the ZIP file with the Atylss Scripts to creating custom Emotes, You'll need to start by downloading that.
