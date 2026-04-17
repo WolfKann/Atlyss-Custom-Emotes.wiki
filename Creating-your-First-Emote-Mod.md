@@ -68,6 +68,14 @@ Init animations are not required if you want to immediately move someone into a 
 
 "Init" is where you will put your NON-LOOPING full animation, you will leave Loop as "None (Animation Clip"
 
+Exit Time:
+
+Time in seconds that it takes to "transition" out of the animation,  1 = 1 Second, 0.75 = 0.75 Seconds
+
+Transition Duration: How long it takes to Transition from the base game animations into the "Init" Animation, AND how long it takes to transition from the "Init" Animation to the "Loop" Animation (if applicable)
+
+Transition Offset is just an Offset before the transition starts, I'd recommend leaving it at 0 in most cases.
+
 
 
 
