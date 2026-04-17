@@ -22,4 +22,17 @@ Take the files inside the second Zip, and drag and drop them into this new "Emot
 
 Let it import, and it should generate some new options in your Unity Project upon Completion
 
+Now, head back to your base Project Assets Directory
+
+<img width="221" height="187" alt="image" src="https://github.com/user-attachments/assets/184a00e4-cab4-4acc-a36f-04c077ef56bc" />
+
+and make a new folder for your Emote Mod
+
+Everything you do for your Emote Packages should be inside this folder, if you plan on making numerous packages, I would make a new sub folder for each one, I named my base folder "CustomEmotes" but you can name it whatever you want.
+
+<img width="257" height="195" alt="image" src="https://github.com/user-attachments/assets/6890f8d3-934f-4996-ad02-b40ff023a958" />
+
+Inside this folder you will make a folder for each of your Emote Mods (if you're making multiple separate ones, otherwise you'll make one folder for everything if it's going to all be in one mod.)
+
+<img width="156" height="167" alt="image" src="https://github.com/user-attachments/assets/263834cf-a3eb-4d1e-aa60-36e2e9afaa20" />
 
