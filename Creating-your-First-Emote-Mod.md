@@ -13,9 +13,6 @@ First thing you'll need to make is an EmotePackage, think of this like the "Brai
 
 _**It will hold all of the options for what we'll use in emote mod**_
 
-<img width="1329" height="913" alt="image" src="https://github.com/user-attachments/assets/685be63d-78cf-431c-ac16-e0432a7a10ae" />
-
 Firstly, Make an Emote Package inside your custom Mod Folder, and rename it to _Package
 
-<img width="445" height="182" alt="image" src="https://github.com/user-attachments/assets/7b3ef883-afdd-4b14-9348-df059e8a0b8e" />
 
