@@ -3,7 +3,7 @@ Once you have your Emote Mod Folder made and the Emote Scripts imported into uni
 
 I setup three folders, named "Emote Animations, Emote Package, Sprites"
 
-<img width="442" height="141" alt="image" src="https://github.com/user-attachments/assets/98565222-4753-44cc-b5a4-9f96c6cb09f9" />
+<img width="457" height="176" alt="image" src="https://github.com/user-attachments/assets/7a396797-c606-46ef-bdb5-723b4c3f9498" />
 
 This is where you'll separate the components of your Emote Package for easy editing.
 
@@ -13,6 +13,18 @@ First thing you'll need to make is an EmotePackage, think of this like the "Brai
 
 _**It will hold all of the options for what we'll use in emote mod**_
 
-Firstly, Make an Emote Package inside your custom Mod Folder, and rename it to _Package
+<img width="1344" height="832" alt="image" src="https://github.com/user-attachments/assets/8d067ca7-6331-4d46-8084-dc84047648c4" />
 
+Then, Make an Emote Package inside your custom Mod Folder, and rename it to _Package
+
+<img width="510" height="199" alt="image" src="https://github.com/user-attachments/assets/0e0b9a0d-6219-44a7-b3ba-120255641f61" />
+
+On the right, your Inspector when you click on _Package will be empty
+
+<img width="488" height="205" alt="image" src="https://github.com/user-attachments/assets/995e4404-3038-4079-a92b-0740571bb0fc" />
+
+Pack ID: the prefix/name of the Mod that appears in easy settings (here is an example completed Package)
+Emotes (Drop Arrow with Number Number):" This is where you will drag emote files in, the number is how many slots you have, you can always add extra slots if you run out. keep in mind this is not updated automatically when you make new emote files, you'll need to click the + or - Button, or add +1 to the listed number to expand the "Element" slots.
+
+<img width="487" height="207" alt="image" src="https://github.com/user-attachments/assets/d8470929-1f3d-40d7-94a1-d92faf3fcbef" />
 
