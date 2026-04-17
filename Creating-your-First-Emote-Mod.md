@@ -28,3 +28,10 @@ Emotes (Drop Arrow with Number Number):" This is where you will drag emote files
 
 <img width="487" height="207" alt="image" src="https://github.com/user-attachments/assets/d8470929-1f3d-40d7-94a1-d92faf3fcbef" />
 
+Moving back to your Base Mod Folder
+
+We're going to setup the "Emote Package" Now
+
+<img width="344" height="170" alt="image" src="https://github.com/user-attachments/assets/962d7971-cf45-4586-801b-60868d367fc8" />
+
+
