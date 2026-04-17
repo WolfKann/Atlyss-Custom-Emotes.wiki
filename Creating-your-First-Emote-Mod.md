@@ -42,7 +42,7 @@ Name the new package whatever Emote you want
 
 <img width="1632" height="493" alt="image" src="https://github.com/user-attachments/assets/e0d24dac-b102-45e5-8587-3aad83c17b92" />
 
-On the Inspector you will have options for selecting the Emote's Sprite Icon* Icon # **(this is required)**
+On the Inspector you will have options for selecting the Emote's Sprite Icon* Icon **(this is required)**
 * Sprites are a transparent-possible image that renders in game
 a background icon (for when it appears on the emote wheel but not hovered over/selected) ## (this is NOT required)
 and an "active" background icon (for when it appears on the emote wheel and is hovered over/selected) ## (this is NOT required)
@@ -51,7 +51,7 @@ and an "active" background icon (for when it appears on the emote wheel and is h
 
 You can also set the Emote's Name, which will appear in the Emote Wheel in game.
 
-Emote ID and "Is Vanilla" is an internal value for the Emote Wheel mod to assign. ## ### _**LEAVE THESE BLANK**_
+Emote ID and "Is Vanilla" is an internal value for the Emote Wheel mod to assign. ## _**LEAVE THESE BLANK**_
 
 You will now have two options for Emotes:
 
