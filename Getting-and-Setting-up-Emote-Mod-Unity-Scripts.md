@@ -26,7 +26,9 @@ Now, head back to your base Project Assets Directory
 
 <img width="221" height="187" alt="image" src="https://github.com/user-attachments/assets/184a00e4-cab4-4acc-a36f-04c077ef56bc" />
 
-and make a new folder for your Emote Mod
+and make a new folder for your Emote Mod Bundles to be in
+
+<img width="371" height="182" alt="image" src="https://github.com/user-attachments/assets/e1642b7b-de30-4e88-b03a-cd0b8e9a9262" />
 
 Everything you do for your Emote Packages should be inside this folder, if you plan on making numerous packages, I would make a new sub folder for each one, I named my base folder "CustomEmotes" but you can name it whatever you want.
 
