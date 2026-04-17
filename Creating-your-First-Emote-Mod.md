@@ -47,9 +47,11 @@ On the Inspector you will have options for selecting the Emote's Sprite Icon* Ic
 a background icon (for when it appears on the emote wheel but not hovered over/selected) ## (this is NOT required)
 and an "active" background icon (for when it appears on the emote wheel and is hovered over/selected) ## (this is NOT required)
 
+<img width="550" height="235" alt="image" src="https://github.com/user-attachments/assets/a6201440-eccb-44db-b949-1f1c4eb3553a" />
+
 You can also set the Emote's Name, which will appear in the Emote Wheel in game.
 
-Emote ID is an internal value for the Emote Wheel mod to assign. ## ### _**LEAVE THIS BLANK**_
+Emote ID and "Is Vanilla" is an internal value for the Emote Wheel mod to assign. ## ### _**LEAVE THESE BLANK**_
 
 You will now have two options for Emotes:
 
